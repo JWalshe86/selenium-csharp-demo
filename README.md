@@ -10,3 +10,7 @@ dotnet test -c Release
 - xUnit (Theory + InlineData)
 - Page Object Model example
 - GitHub Actions CI (Ubuntu, headless Chrome)
+
+## CI Proof
+
+![GitHub Actions passing run](./ci-success.png)
